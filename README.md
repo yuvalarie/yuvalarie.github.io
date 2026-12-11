@@ -1,12 +1,12 @@
-# Yuval Arie — Games & Code
+# Yuval Arie — Software Engineer & Game Developer
 
-A responsive, static portfolio for `yuvalarie.github.io`, built from the seven public repositories shared with this chat. Project summaries and credits are based on their READMEs; game links point to the documented itch.io and YouTube pages.
+A responsive, static portfolio at https://yuvalarie.github.io/. Professional experience, education, skills and contact links are based on Yuval's supplied CV. The seven-project collection uses the public repository READMEs and credits, with game and demo links on itch.io and YouTube.
 
-## Publish on GitHub Pages
+## Publishing
 
-Create a public repository named `yuvalarie.github.io` under `yuvalarie`. Place `index.html`, `styles.css`, `script.js`, `favicon.svg` and `.nojekyll` at its root. In **Settings → Pages**, select **Deploy from a branch**, choose the default branch and **/(root)**, then save.
+The repository is `yuvalarie/yuvalarie.github.io`. GitHub Pages deploys from `main`, at the repository root. Commit changes to that branch to update the site.
 
-The portfolio will be available at https://yuvalarie.github.io/ after GitHub's deployment completes.
+The One More Thing demo is https://www.youtube.com/watch?v=GKyTfurqGrI.
 
 ## Edit
 
@@ -18,4 +18,4 @@ For a local preview, run `python -m http.server 4173 --bind 127.0.0.1` from this
 
 Game artwork remains credited to the original project teams. Original images are referenced from the public project repositories and itch.io pages; they require an internet connection. The Super Mario World and spreadsheet illustrations are decorative HTML/CSS, not gameplay or application screenshots. Google Fonts is used with local font fallbacks.
 
-No private email address, credentials, or non-public repository content is included. Project credits can be expanded on each card. All seven project cards are available without JavaScript; JavaScript adds filtering.
+The CV's contact email and LinkedIn profile are included; its phone number and the original PDF are not published. No credentials or non-public repository content are included. Project credits and earlier military experience can be expanded on the page. All seven project cards are available without JavaScript; JavaScript adds filtering.
